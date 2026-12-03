@@ -35,7 +35,7 @@ window.parent.sbClient.on('General.Custom', (response) => {
 
 
 /////////////////
-// PRINTER BOT //
+// WIDGET NAME //
 /////////////////
 
 
