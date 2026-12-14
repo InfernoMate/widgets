@@ -444,8 +444,7 @@ async function KickConnect() {
 		youtubeUsername = broadcasterInfo.platforms.youtube.broadcastUserName;
 
 	// If user has not manually set Kick username, try to grab if from Streamer.bot
-	if (!kickUsername)
-	{
+	if (!kickUsername) {
 		if (broadcasterInfo.platforms.kick)
 			kickUsername = broadcasterInfo.platforms.kick.broadcasterLogin;
 		else
